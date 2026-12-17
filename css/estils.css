@@ -14,6 +14,9 @@ html {
 body {
   font-size: var(--mida-lletra);
   font-family: 'Roboto', sans-serif;
+  background-color: #f4f7f6;
+  color: var(--fosc);
+  line-height: 1.6;
 }
 
 /* Utilitats */
@@ -31,6 +34,7 @@ body {
   color: var(--secundari);
   text-align: center;
   font-size: 3.8rem;
+  line-height: 1.2;
 }
 
 .titol span {
@@ -45,6 +49,8 @@ body {
   font-size: 2rem;
   font-weight: 700;
   padding: 1rem;
+  border-radius: 6px;
+  transition: background-color 2.0s;
 }
 
 .navegacio-principal a:hover {
@@ -56,21 +62,13 @@ body {
 }
 
 /* Contingut */
+main {
+  padding-top: 1rem;
+}
+
 main h2 {
   color: var(--secundari);
-}
-
-footer {
-  border-top: 1px solid var(--gris);
-  margin-top: 4rem;
-  text-align: center;
-}
-
-/* Extres: estètica neta i moderna */
-body {
-  background-color: #f4f7f6;
-  color: var(--fosc);
-  line-height: 1.6;
+  font-size: 2.4rem;
 }
 
 /* Cada secció és una targeta blanca */
@@ -82,15 +80,10 @@ main section {
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-main h2 {
-  font-size: 2.4rem;
-}
-
 main li {
   margin-bottom: 0.8rem;
 }
 
-/* Enllaços del contingut */
 main a {
   color: var(--secundari);
   font-weight: 700;
@@ -102,16 +95,9 @@ main a:hover {
   text-decoration: underline;
 }
 
-/* Botons del menú */
-.navegacio-principal a {
-  border-radius: 6px;
-  transition: background-color 0.2s;
-}
-
-main {
-  padding-top: 1rem;
-}
-
-.titol {
-  line-height: 1.2;
+/* Peu de pàgina */
+footer {
+  border-top: 1px solid var(--gris);
+  margin-top: 4rem;
+  text-align: center;
 }
